@@ -1,0 +1,23 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Utku Köse
+
+The content of this repository (the README files, the texts of the game in
+English and Turkish, including its dialogs, knowledge cards, test questions
+and learning outcomes, and the screenshots) is licensed under the Creative
+Commons Attribution 4.0 International License.
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided that appropriate credit is given, a link to the license
+is provided, and any changes are indicated.
+
+The full legal text of the license is available at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+A human-readable summary is available at:
+https://creativecommons.org/licenses/by/4.0/
+
+The source code in this repository is licensed separately under the MIT
+License; see the LICENSE file. The bundled three.js library keeps its own MIT
+license and the Atkinson Hyperlegible typeface its SIL Open Font License 1.1
+(assets/vendor/).

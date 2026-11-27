@@ -1,0 +1,7 @@
+{
+  "name": "nokta-climate-quest-vendor",
+  "private": true,
+  "description": "Builds the trimmed three.js bundle of NOKTA Climate Quest (assets/vendor/three.game.min.js).",
+  "scripts": { "build": "node build_vendor.js" },
+  "devDependencies": { "esbuild": "0.24.0", "three": "0.170.0" }
+}

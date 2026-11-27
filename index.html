@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NOKTA Climate Quest · NOKTA İklim Macerası</title>
+<meta name="description" content="A 3D platform adventure on campus climate and the environment for the NOKTA project. Measure the campus, check the data and build a solution card. Turkish and English.">
+<meta name="author" content="Prof. Dr. Utku Kose">
+<meta name="theme-color" content="#0e7a78">
+<meta property="og:title" content="NOKTA Climate Quest · NOKTA İklim Macerası">
+<meta property="og:description" content="A 3D platform adventure on campus climate and the environment, with a pre-test and a final test.">
+<meta property="og:image" content="docs/images/title.png">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/fonts/atkinson.css">
+<link rel="stylesheet" href="assets/game.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage"></div>
+  <div id="hud" hidden>
+    <div id="hud-left">
+      <div id="hud-level"></div>
+      <div id="hud-obj" class="panel"></div>
+      <div id="hud-meter" class="panel" hidden></div>
+      <div id="hud-carry" class="panel" hidden></div>
+    </div>
+    <div id="hud-right">
+      <div id="hud-stats"></div>
+      <button type="button" id="b-journal" class="ibtn"></button>
+      <button type="button" id="b-menu" class="ibtn"></button>
+    </div>
+    <div id="hud-prompt" hidden></div>
+    <div id="hud-busy" hidden></div>
+  </div>
+  <div id="touch" hidden>
+    <div id="joy"><div id="joy-knob"></div></div>
+    <div id="tbtns">
+      <button type="button" id="t-cam" class="tbtn small"></button>
+      <button type="button" id="t-act" class="tbtn"></button>
+      <button type="button" id="t-jump" class="tbtn big"></button>
+    </div>
+  </div>
+  <div id="dlg" hidden aria-live="polite"></div>
+  <div id="ov" hidden><div id="ov-card" class="card" role="dialog" aria-modal="true"></div></div>
+  <div id="toasts" aria-live="polite"></div>
+  <div id="boot"><div class="spin"></div><p>Loading NOKTA Climate Quest<br>NOKTA İklim Macerası yükleniyor</p></div>
+</div>
+<noscript><p class="nojs">This game needs JavaScript. Bu oyun için JavaScript gereklidir.</p></noscript>
+<script src="assets/vendor/three.game.min.js"></script>
+<script src="assets/game-data.js"></script>
+<script src="assets/engine.js"></script>
+<script src="assets/ui.js"></script>
+<script src="assets/levels.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

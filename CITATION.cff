@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this game, please cite it as below."
+title: "NOKTA Climate Quest: A 3D Platform Adventure on Campus Climate, Air, Waste, Water and Energy"
+abstract: >-
+  A bilingual (English and Turkish) third-person 3D platform adventure that runs
+  in the browser, prepared for the NOKTA National Environment Workshop of
+  28 November 2026. In five levels players measure a campus heat island, trace
+  local PM2.5 sources, sort waste by the Zero Waste colors, save water and
+  energy, check an AI-written report and build a solution card. Nine learning
+  outcomes are measured with the same twelve questions before and after play,
+  and a result card with a check code reports the gains.
+type: software
+authors:
+  - family-names: "Köse"
+    given-names: "Utku"
+    orcid: "https://orcid.org/0000-0002-9652-6415"
+    affiliation: "Süleyman Demirel University, Isparta, Türkiye"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: MIT
+url: "https://utkukose.github.io/climate-quest-nokta2026-NB-game/"
+repository-code: "https://github.com/utkukose/climate-quest-nokta2026-NB-game"
+keywords:
+  - serious game
+  - educational game
+  - climate education
+  - environmental awareness
+  - urban heat island
+  - air quality
+  - zero waste
+  - learning outcomes
+  - pre-test and post-test
+  - NOKTA
+references:
+  - type: software
+    title: "AI-Based Environmental Data Analysis and Interpretation: From Campus Sensor Readings to Evidence and Action (NOKTA Workshop, ÜNİDES 2026)"
+    authors:
+      - family-names: "Köse"
+        given-names: "Utku"
+    year: 2026
+    url: "https://github.com/utkukose/env-data-ai-nokta2026-NB-workshop"

@@ -11,11 +11,12 @@
 
   var LEVEL_CARDS = [["hi", "sunny", "shade", "green", "fair", "albedo", "roof"], ["pm", "who", "traffic", "idle", "smoke", "humid"],
     ["colors", "battery", "napkin", "compost", "hierarchy"], ["tap", "rain", "irrig", "light", "solar", "youth"], ["warmup", "missing", "ai", "claim", "paris", "cop31"]];
+  D.levels.forEach(function (l, i) { Object.keys(l.lost || {}).forEach(function (id) { LEVEL_CARDS[i].push("c_" + id); }); });
   var TOTAL_CARDS = Object.keys(D.cards).length;
   var LETTERS = ["A", "B", "C", "D", "E"];
 
   var LV = null, ctx = null, inLevel = false, menuOpen = false, lastGateMsg = 0;
-  var input = { fwd: 0, str: 0, jump: false, act: false };
+  var input = { fwd: 0, str: 0, jump: false, act: false, walk: false };
   var keys = {}, joy = { active: false, x: 0, y: 0, id: null, cx: 0, cy: 0 };
   NQ.touch = !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
 
@@ -54,7 +55,7 @@
       say: function (who, lines, cb) { U.say(who, lines, cb); },
       ask: function (who, q, cb) { U.ask(who, q, function (first) { c.result(first); if (cb) cb(first); }); },
       toast: function (txt, kind) { U.toast(esc(txt), kind); },
-      measure: function (cb, text) { U.busyBar(1100, text || u("measuring"), cb); },
+      measure: function (cb, text) { E.P.action = 1.6; U.busyBar(1250, text || u("measuring"), function () { E.P.action = Math.min(E.P.action, 0.15); cb(); }); },
       refresh: function () { if (LV && LV.refresh) LV.refresh(false); hudUpdate(); },
       finish: function () { finishLevel(); },
       gateMsg: function () { var n = Date.now(); if (n - lastGateMsg > 3000) { lastGateMsg = n; U.toast(esc(u("exitLocked")), "warn"); } },
@@ -116,7 +117,7 @@
   }
 
   /* ---------- Main loop ---------- */
-  var last = 0, saveT = 0, meterT = 0;
+  var last = 0, saveT = 0, meterT = 0, hudT = 0;
   function readInput() {
     var f = 0, s = 0;
     if (keys.KeyW || keys.ArrowUp) f += 1;
@@ -125,6 +126,7 @@
     if (keys.KeyA || keys.ArrowLeft) s -= 1;
     if (joy.active) { f = -joy.y; s = joy.x; }
     input.fwd = f; input.str = s;
+    input.walk = !!(keys.ShiftLeft || keys.ShiftRight);
   }
   function checkWorld() {
     var W = E.world(), P = E.P;
@@ -170,9 +172,13 @@
       if (inLevel && E.world() === W) {
         var it = nearest();
         U.hud.prompt(it ? (typeof it.label === "function" ? it.label() : it.label) : null);
-        if (input.act) { input.act = false; if (it) it.act(); }
+        if (input.act) {
+          input.act = false;
+          if (it) { E.P.faceTo = it.obj ? [it.obj.position.x, it.obj.position.z] : [it.x, it.z]; it.act(); }
+        }
         E.updateGuide(dt, LV.target ? LV.target() : null);
         if (LV.meter) { meterT -= dt; if (meterT <= 0) { meterT = 0.2; U.hud.meter(LV.meter()); } }
+        hudT -= dt; if (hudT <= 0) { hudT = 0.3; hudUpdate(); }
       }
     } else {
       input.jump = false; input.act = false;
@@ -182,6 +188,7 @@
       S().playMs += dt * 1000; if (S().run) S().run.ms = (S().run.ms || 0) + dt * 1000;
       saveT += dt; if (saveT > 5) { saveT = 0; NQ.save(); }
     }
+    if (inLevel) E.animPlayer(dt);
     E.updateCamera(dt);
     E.render();
   }
@@ -497,7 +504,7 @@
   function levelIntro(i) {
     var d = D.levels[i];
     var html = '<p class="kicker">' + esc(NQ.fmt(u("levelN"), { n: i + 1 })) + "</p><h2>" + esc(t(d.title)) + '</h2><p class="table-tag">' + esc(t(d.table)) + '</p><p class="lead">' + esc(t(d.intro)) +
-      "</p><h3>" + esc(u("objectives")) + '</h3><ol class="obj-list">' + LV.objectives().map(function (o) { return "<li>" + esc(o.t) + "</li>"; }).join("") + '</ol><p class="muted">' +
+      '</p><p class="lost-note">' + esc(u("lostIntro")) + "</p><h3>" + esc(u("objectives")) + '</h3><ol class="obj-list">' + LV.objectives().map(function (o) { return "<li>" + esc(o.t) + "</li>"; }).join("") + '</ol><p class="muted">' +
       esc(NQ.touch ? u("introTouch") : u("introKeys")) + '</p><div class="nav">' + btn("go", u("begin"), "primary") + "</div>";
     U.open(html, function (card) { wire(card, { go: function () { ctx.set("intro"); U.close(); } }); });
   }
@@ -611,6 +618,7 @@
     objectives: function () { return LV ? LV.objectives() : null; },
     start: function (i, r) { startLevel(i, !!r); },
     flag: function (k, v) { if (ctx) { ctx.set(k, v === undefined ? 1 : v); ctx.refresh(); } },
+    lost: function () { return inLevel && NQ.LOSTNOW ? NQ.LOSTNOW.left() : []; },
     movers: function () { var W = E.world(); return W ? W.cols.filter(function (c) { return c.mov; }).map(function (c) { return [c.x0, c.y0, c.z0, c.x1, c.y1, c.z1]; }) : []; },
     resultText: resultText
   };

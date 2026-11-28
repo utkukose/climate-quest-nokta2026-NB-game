@@ -6,7 +6,9 @@ import {
   CircleGeometry, RingGeometry, TorusGeometry, CapsuleGeometry, BufferGeometry, BufferAttribute,
   MeshLambertMaterial, MeshBasicMaterial, PointsMaterial, SpriteMaterial, CanvasTexture,
   Vector3, Clock, MathUtils, SRGBColorSpace, PCFSoftShadowMap,
-  DoubleSide, AdditiveBlending, NormalBlending
+  DoubleSide, AdditiveBlending, NormalBlending,
+  MeshStandardMaterial, ACESFilmicToneMapping, NoToneMapping, RepeatWrapping, BackSide, Float32BufferAttribute,
+  PMREMGenerator, Euler, Quaternion, Matrix4
 } from 'three';
 
 window.THREE = {
@@ -16,5 +18,7 @@ window.THREE = {
   CircleGeometry, RingGeometry, TorusGeometry, CapsuleGeometry, BufferGeometry, BufferAttribute,
   MeshLambertMaterial, MeshBasicMaterial, PointsMaterial, SpriteMaterial, CanvasTexture,
   Vector3, Clock, MathUtils, SRGBColorSpace, PCFSoftShadowMap,
-  DoubleSide, AdditiveBlending, NormalBlending
+  DoubleSide, AdditiveBlending, NormalBlending,
+  MeshStandardMaterial, ACESFilmicToneMapping, NoToneMapping, RepeatWrapping, BackSide, Float32BufferAttribute,
+  PMREMGenerator, Euler, Quaternion, Matrix4
 };

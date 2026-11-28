@@ -29,6 +29,13 @@ svg { display: block; }
 #hud-obj li.done .tick { border-color: var(--ok); background: var(--ok); color: #fff; }
 #hud-obj .tick svg { width: 14px; height: 14px; }
 #hud-obj .cnt { color: var(--teal); }
+#hud-obj .sig { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; margin-left: 6px; vertical-align: -1px; }
+#hud-obj .sig i { display: block; width: 4px; border-radius: 1px; background: rgba(28, 39, 51, 0.18); }
+#hud-obj .sig i:nth-child(1) { height: 4px; } #hud-obj .sig i:nth-child(2) { height: 6px; } #hud-obj .sig i:nth-child(3) { height: 8px; }
+#hud-obj .sig i:nth-child(4) { height: 10px; } #hud-obj .sig i:nth-child(5) { height: 12px; }
+#hud-obj .sig i.on { background: #e08a1e; }
+#hud-obj li.sig-item:not(.cur) { font-size: 13px; }
+.lost-note { background: #fff6e0; border-left: 4px solid #e08a1e; padding: 8px 12px; border-radius: 6px; }
 #hud-meter .m-top { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; }
 #hud-meter .m-top small { color: var(--muted); }
 #hud-meter .m-val { font-size: 26px; font-weight: 700; margin: 2px 0 4px; font-variant-numeric: tabular-nums; }
@@ -248,7 +255,7 @@ table.outc td.sc { white-space: nowrap; text-align: right; }
 @media (max-width: 700px) {
   #hud-left { width: min(260px, 58vw); }
   #hud-obj h3 { display: none; }
-  #hud-obj li:not(.cur) { display: none; }
+  #hud-obj li:not(.cur):not(.sig-item) { display: none; }
   #hud-obj { padding: 8px 10px; }
   #hud-level { font-size: 12.5px; padding: 5px 10px; }
   .chip { font-size: 13px; padding: 4px 8px; }
@@ -277,7 +284,7 @@ table.outc td.sc { white-space: nowrap; text-align: right; }
   .dlg-box { max-height: 80vh; padding: 12px 14px; }
   .dlg-text { font-size: 15.5px; margin-bottom: 6px; }
   .opt { padding: 7px 10px; }
-  #hud-obj li:not(.cur) { display: none; }
+  #hud-obj li:not(.cur):not(.sig-item) { display: none; }
   #hud-obj h3 { display: none; }
   #joy { width: 112px; height: 112px; }
   .tbtn.big { width: 72px; height: 72px; }

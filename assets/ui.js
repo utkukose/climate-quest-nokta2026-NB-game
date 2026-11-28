@@ -26,8 +26,9 @@
   };
 
   /* ---------- Dialogs ---------- */
-  var dlgOpen = false, ovOpen = false, busyOn = false;
+  var dlgOpen = false, ovOpen = false, busyOn = false, curWho = null;
   U.busy = function () { return dlgOpen || ovOpen || busyOn; };
+  U.dlgWho = function () { return dlgOpen ? curWho : null; };
   U.dlgOpen = function () { return dlgOpen; };
   U.ovOpen = function () { return ovOpen; };
   function whoHtml(who) {
@@ -35,11 +36,12 @@
     var n = D.names[who] ? t(D.names[who]) : t(who);
     return '<div class="dlg-who">' + esc(n) + "</div>";
   }
-  function closeDlg() { var el = $("dlg"); el.hidden = true; el.innerHTML = ""; dlgOpen = false; }
+  function closeDlg() { var el = $("dlg"); el.hidden = true; el.innerHTML = ""; dlgOpen = false; curWho = null; }
   U.closeDlg = closeDlg;
   /* lines: one text object or a list; cb runs after the last line. */
   U.say = function (who, lines, cb) {
     var list = (Array.isArray(lines) ? lines : [lines]).slice(), i = 0;
+    curWho = who || null;
     function step() {
       if (i >= list.length) { closeDlg(); if (cb) cb(); return; }
       var el = $("dlg");
@@ -57,6 +59,7 @@
   U.ask = function (who, q, cb) {
     var order = NQ.shuffle(q.opts.map(function (_, i) { return i; }));
     var first = true, solved = false, el = $("dlg");
+    curWho = who || null;
     el.innerHTML = '<div class="dlg-box">' + whoHtml(who) + '<p class="dlg-text">' + esc(t(q.text)) + '</p><div class="dlg-opts">' +
       order.map(function (oi, k) {
         return '<button type="button" class="opt" data-i="' + oi + '"><span class="key">' + (k + 1) + "</span><span>" + esc(t(q.opts[oi].t)) + "</span></button>";
@@ -69,7 +72,7 @@
         var o = q.opts[+b.getAttribute("data-i")];
         fb.hidden = false;
         if (o.ok) {
-          solved = true; b.classList.add("right");
+          solved = true; b.classList.add("right"); curWho = who || null;
           each(el, ".opt", function (x) { x.disabled = true; });
           fb.className = "dlg-fb ok";
           fb.innerHTML = "<b>" + esc(u("correct")) + ".</b> " + esc(t(o.fb || ""));
@@ -125,9 +128,15 @@
       var cur = -1;
       list.forEach(function (o, i) { if (cur < 0 && !o.done) cur = i; });
       var html = '<h3>' + esc(u("objectives")) + "</h3><ol>" + list.map(function (o, i) {
-        var cls = o.done ? "done" : (i === cur ? "cur" : "");
+        var cls = (o.done ? "done" : (i === cur ? "cur" : "")) + (o.sig != null ? " sig-item" : "");
+        var sig = "";
+        if (o.sig != null) {
+          sig = ' <span class="sig" role="img" aria-label="' + esc(u("signal")) + ": " + o.sig + '/5">';
+          for (var k = 1; k <= 5; k++) sig += '<i class="' + (k <= o.sig ? "on" : "") + '"></i>';
+          sig += "</span>";
+        }
         return '<li class="' + cls + '"><span class="tick">' + (o.done ? IC.check : "") + "</span><span>" + esc(o.t) +
-          (o.n != null ? ' <b class="cnt">' + o.n + "/" + o.N + "</b>" : "") + "</span></li>";
+          (o.n != null ? ' <b class="cnt">' + o.n + "/" + o.N + "</b>" : "") + sig + "</span></li>";
       }).join("") + "</ol>";
       if (html !== lastObj) { $("hud-obj").innerHTML = html; lastObj = html; }
     },

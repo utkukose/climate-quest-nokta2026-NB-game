@@ -7,9 +7,9 @@
 
   var ui = {
     title: L("NOKTA İklim Macerası", "NOKTA Climate Quest"),
-    subtitle: L("Kampüsünü ölç, verini denetle, çözümünü kur.", "Measure your campus, check your data, build your solution."),
-    story: L("NOKTA saha gönüllüsü olarak sırt çantanızdaki ölçüm istasyonuyla kampüsü dolaşacaksınız. Beş bölümde ısı adasını, kirli havayı, atıkları, su ve enerji israfını inceleyecek, sonunda verilerinizle bir çözüm kartı hazırlayacaksınız. Oyun yaklaşık 30-40 dakika sürer.",
-      "As a NOKTA field volunteer, you walk the campus with the measurement station in your backpack. In five levels you study the heat island, polluted air, waste, and the waste of water and energy. At the end you build a solution card from your own data. The game takes about 30 to 40 minutes."),
+    subtitle: L("Kampüsü keşfet, kayıp canlıları bul, iklim için çözüm üret.", "Explore the campus, find the lost creatures, build climate solutions."),
+    story: L("Dün geceki fırtına ve sıcak hava dalgası kampüsü alt üst etti. NOKTA saha gönüllüsü olarak sırt çantanızdaki ölçüm istasyonuyla beş bölümü dolaşacaksınız. Isı adasını, kirli havayı, atıkları, su ve enerji israfını inceleyecek, yolunu kaybetmiş canlıları bulup onlara yardım edeceksiniz. Her canlı size doğa ve iklim hakkında yeni bir şey öğretecek. Sonunda bulgularınızla bir çözüm kartı hazırlayacaksınız. Oyun yaklaşık 40-50 dakika sürer.",
+      "Last night's storm and the heat wave turned the campus upside down. As a NOKTA field volunteer, you walk through five levels with the measurement station in your backpack. You study the heat island, polluted air, waste, and the waste of water and energy, and you find lost creatures and help them. Every creature teaches you something new about nature and climate. At the end you build a solution card from your findings. The game takes about 40 to 50 minutes."),
     newGame: L("Yeni oyun", "New game"),
     cont: L("Kaldığım yerden", "Continue"),
     levels: L("Bölümler", "Levels"),
@@ -63,18 +63,18 @@
     source: L("Kaynak", "Source"),
     outcome: L("Kazanım", "Outcome"),
     helpTitle: L("Kontroller", "Controls"),
-    helpKeys: L("<b>Hareket:</b> W A S D ya da ok tuşları · <b>Zıplama:</b> Boşluk · <b>Etkileşim:</b> E ya da Enter · <b>Kamera:</b> Fareyle sürükleme, yakınlaştırma için tekerlek · <b>Kamerayı arkaya alma:</b> C · <b>Saha günlüğü:</b> J · <b>Menü:</b> Esc",
-      "<b>Move:</b> W A S D or arrow keys · <b>Jump:</b> Space · <b>Interact:</b> E or Enter · <b>Camera:</b> Drag with the mouse, wheel to zoom · <b>Camera behind you:</b> C · <b>Field journal:</b> J · <b>Menu:</b> Esc"),
-    helpTouch: L("<b>Dokunmatik ekran:</b> Sol alttaki çubukla yürüyünüz, sağdaki düğmelerle zıplayınız ve etkileşime geçiniz. Ekranın sağ yarısında parmağınızı kaydırarak kamerayı döndürebilirsiniz.",
-      "<b>Touch screen:</b> Walk with the stick at the bottom left, and jump and interact with the buttons on the right. Slide a finger on the right half of the screen to turn the camera."),
-    helpGoal: L("Her bölümde sol üstteki hedefleri sırayla tamamlayınız. Karakterin üstündeki ok ve yerdeki ışık sütunu bir sonraki hedefi gösterir. Her bölümde üç parlayan yaprak saklıdır; yaprakların hepsi bulunduğunda bir yıldız kazanılır. Soruları ve bulmacaları ilk denemede çözmek de bir yıldız kazandırır.",
-      "In each level, complete the objectives at the top left in order. The arrow above your character and the column of light on the ground point to the next objective. Each level hides three glowing leaves, and finding all of them earns a star. Solving the questions and puzzles at the first try earns another star."),
+    helpKeys: L("<b>Hareket:</b> W A S D ya da ok tuşları · <b>Yürüme:</b> Hareket sırasında Shift basılı tutulur · <b>Zıplama:</b> Boşluk · <b>Etkileşim:</b> E ya da Enter · <b>Kamera:</b> Fareyle sürükleme, yakınlaştırma için tekerlek · <b>Kamerayı arkaya alma:</b> C · <b>Saha günlüğü:</b> J · <b>Menü:</b> Esc",
+      "<b>Move:</b> W A S D or arrow keys · <b>Walk:</b> Hold Shift while moving · <b>Jump:</b> Space · <b>Interact:</b> E or Enter · <b>Camera:</b> Drag with the mouse, wheel to zoom · <b>Camera behind you:</b> C · <b>Field journal:</b> J · <b>Menu:</b> Esc"),
+    helpTouch: L("<b>Dokunmatik ekran:</b> Sol alttaki çubukla hareket ediniz. Çubuk az itildiğinde karakter yürür, sonuna kadar itildiğinde koşar. Sağdaki düğmelerle zıplayınız ve etkileşime geçiniz. Ekranın sağ yarısında parmağınızı kaydırarak kamerayı döndürebilirsiniz.",
+      "<b>Touch screen:</b> Move with the stick at the bottom left. A small push walks and a full push runs. Jump and interact with the buttons on the right. Slide a finger on the right half of the screen to turn the camera."),
+    helpGoal: L("Her bölümde sol üstteki hedefleri sırayla tamamlayınız. Karakterin üstündeki ok ve yerdeki ışık sütunu bir sonraki hedefi gösterir. Her bölümde üç parlayan yaprak saklıdır; yaprakların hepsi bulunduğunda bir yıldız kazanılır. Soruları ve bulmacaları ilk denemede çözmek de bir yıldız kazandırır. Her bölümde bulunması gereken üç kayıp canlı da vardır: Hedef listesindeki sinyal çubukları yaklaştıkça dolar.",
+      "In each level, complete the objectives at the top left in order. The arrow above your character and the column of light on the ground point to the next objective. Each level hides three glowing leaves, and finding all of them earns a star. Solving the questions and puzzles at the first try earns another star. Every level also has three lost creatures to find: The signal bars in the list of objectives fill up as you get closer."),
     preTitle: L("Ön test", "Pre-test"),
-    preIntro: L("Oyuna başlamadan önce 12 kısa soru var. Bu sorular not için değil, oyunun size ne kazandırdığını ölçmek içindir. Emin olmadığınız soruda size en doğru gelen seçeneği işaretleyiniz. Oyunun sonunda aynı soruları yeniden cevaplayacaksınız.",
-      "Before the game there are 12 short questions. They are not graded: They measure what the game adds to your knowledge. If you are not sure, choose the option that seems most right to you. At the end of the game you will answer the same questions again."),
+    preIntro: L("Oyuna başlamadan önce 15 kısa soru var. Bu sorular not için değil, oyunun size ne kazandırdığını ölçmek içindir. Emin olmadığınız soruda size en doğru gelen seçeneği işaretleyiniz. Oyunun sonunda aynı soruları yeniden cevaplayacaksınız.",
+      "Before the game there are 15 short questions. They are not graded: They measure what the game adds to your knowledge. If you are not sure, choose the option that seems most right to you. At the end of the game you will answer the same questions again."),
     postTitle: L("Son test", "Final test"),
-    postIntro: L("Tebrikler, bütün bölümleri tamamladınız! Şimdi başta cevapladığınız 12 soruyu yeniden cevaplayınız. Ardından her sorunun doğru cevabını ve açıklamasını göreceksiniz.",
-      "Congratulations, you have finished all levels! Now answer the same 12 questions as at the start. Afterwards you will see the right answer and an explanation for each question."),
+    postIntro: L("Tebrikler, bütün bölümleri tamamladınız! Şimdi başta cevapladığınız 15 soruyu yeniden cevaplayınız. Ardından her sorunun doğru cevabını ve açıklamasını göreceksiniz.",
+      "Congratulations, you have finished all levels! Now answer the same 15 questions as at the start. Afterwards you will see the right answer and an explanation for each question."),
     question: L("Soru", "Question"),
     saved: L("Cevabınız kaydedildi.", "Your answer has been saved."),
     review: L("Cevapların açıklaması", "Explanation of the answers"),
@@ -169,7 +169,15 @@
     actSolve: L("Boruları bağla", "Connect the pipes"),
     actUse: L("Kullan", "Use"),
     actCheck: L("İncele", "Check"),
-    actPresent: L("Sun", "Present")
+    actPresent: L("Sun", "Present"),
+    actHelp: L("Yardım et", "Help"),
+    lostObj: L("Kayıp canlıların bulunması", "Find the lost creatures"),
+    lostIntro: L("Dün geceki fırtına ve sıcak hava dalgası kampüsteki canlıların yolunu şaşırttı. Bu bölümde yardım bekleyen üç canlı saklanıyor. Hedef listesindeki sinyal çubukları en yakın canlıya yaklaştıkça dolar.",
+      "Last night's storm and the heat wave confused the wildlife of the campus. Three creatures are hiding in this level and need help. The signal bars in the list of objectives fill up as you get closer to the nearest one."),
+    lostTag: L("Kayıp canlı", "Lost creature"),
+    lostFirst: L("Çıkış açılmadan önce bu bölümdeki kayıp canlıların hepsini bulunuz. Sinyal çubuklarını izleyiniz.", "Before the exit opens, find all the lost creatures of this level. Follow the signal bars."),
+    lostEco: L("+5 çevre puanı", "+5 eco points"),
+    signal: L("Canlı sinyali", "Creature signal")
   };
 
   var outcomes = {
@@ -181,7 +189,10 @@
     K6: L("Su ve enerji tasarrufu için kampüste uygulanabilir önlemleri seçer.", "Chooses practical measures that save water and energy on a campus."),
     K7: L("YZ'nin yazdığı metinlerde uydurma sayıları ve desteklenmeyen iddiaları ayırt eder.", "Tells invented numbers and unsupported claims apart in texts written by AI."),
     K8: L("Veriye dayanan bir çözüm önerisini sorun, dayanak, çözüm, uygulanabilirlik ve gençlerin rolüyle kurar.", "Builds a data-based proposal with problem, evidence, solution, feasibility and the role of young people."),
-    K9: L("Küresel ısınmanın güncel düzeyini ve Paris Anlaşması'nın sıcaklık hedefini bilir.", "Knows the current level of global warming and the temperature goal of the Paris Agreement.")
+    K9: L("Küresel ısınmanın güncel düzeyini ve Paris Anlaşması'nın sıcaklık hedefini bilir.", "Knows the current level of global warming and the temperature goal of the Paris Agreement."),
+    K10: L("Canlıların yaşam alanı ihtiyaçlarını ve ekosistemdeki görevlerini (tozlaşma, tohum dağılımı, toprak oluşumu, doğal zararlı kontrolü) tanır.", "Recognizes what living things need from their habitat and the work they do in ecosystems, such as pollination, seed dispersal, soil building and natural pest control."),
+    K11: L("Sıcak hava dalgası, kuraklık, fırtına ve ısınmanın canlıları nasıl etkilediğini örneklerle açıklar.", "Explains with examples how heat waves, drought, storms and warming affect living things."),
+    K12: L("Plastik, ışık ve hava kirliliğinin canlılara etkisini ve kirliliği gösteren canlıları tanır, canlıları koruyan gündelik davranışları seçer.", "Recognizes how plastic, light and air pollution affect living things and which living things signal pollution, and chooses everyday actions that protect them.")
   };
 
   var VAGUE = L("Sorun belirli ve ölçülebilir olmalıdır: Nerede, ne kadar, ne zaman?", "A problem must be specific and measurable: Where, how much, when?");
@@ -255,7 +266,169 @@
       why: L("Dayanak, ölçülmüş ve tekrar denetlenebilir bir bulgudur. Görüş, bütçe ya da beğeni sayısı dayanak değildir.", "Evidence is a measured finding that can be checked again. An opinion, a budget or a number of likes is not evidence.") },
     { o: "K9", q: L("Paris Anlaşması küresel sıcaklık artışını sanayi öncesi döneme göre hangi düzeyde sınırlamayı hedefler?", "At what level does the Paris Agreement aim to limit global warming compared with pre-industrial times?"),
       opts: [L("3 °C'nin altında", "Below 3 °C"), L("2 °C'nin oldukça altında, mümkünse 1,5 °C", "Well below 2 °C, and if possible 1.5 °C"), L("0,5 °C", "0.5 °C"), L("Bir sınır belirlemez.", "It sets no limit.")], a: 1,
-      why: L("Hedef 2 °C'nin oldukça altı ve mümkünse 1,5 °C'dir. WMO'ya göre 2024 yaklaşık 1,55 °C ile kayıtlardaki en sıcak yıl oldu, ama hedef onlarca yıllık ortalamalarla değerlendirilir.", "The goal is well below 2 °C and, if possible, 1.5 °C. According to the WMO, 2024 was the warmest year on record at about 1.55 °C, but the goal is judged by averages over decades.") }
+      why: L("Hedef 2 °C'nin oldukça altı ve mümkünse 1,5 °C'dir. WMO'ya göre 2024 yaklaşık 1,55 °C ile kayıtlardaki en sıcak yıl oldu, ama hedef onlarca yıllık ortalamalarla değerlendirilir.", "The goal is well below 2 °C and, if possible, 1.5 °C. According to the WMO, 2024 was the warmest year on record at about 1.55 °C, but the goal is judged by averages over decades.") },
+    { o: "K10", q: L("Tozlaşma nedir?", "What is pollination?"),
+      opts: [L("Arı gibi canlıların çiçekten çiçeğe polen taşıması", "Animals such as bees carrying pollen from flower to flower"), L("Bitkilerin yapraklarından su buharlaştırması", "Plants evaporating water from their leaves"), L("Toprağın solucanlar tarafından havalandırılması", "Earthworms letting air into the soil"), L("Çiçeklerin kuruyup dökülmesi", "Flowers drying up and falling off")], a: 0,
+      why: L("Tozlaşmada polen bir çiçekten diğerine taşınır ve böylece meyve ile tohum oluşabilir. Arılar en önemli tozlayıcılardandır. Bu yüzden çiçekli ve ilaçsız alanlar önemlidir.", "In pollination, pollen is carried from one flower to another, so that fruits and seeds can form. Bees are among the most important pollinators. Flowering areas without pesticides therefore matter.") },
+    { o: "K11", q: L("Uzun süren sıcak ve kurak bir yaz kampüsteki canlıları nasıl etkileyebilir?", "How can a long, hot and dry summer affect the living things on a campus?"),
+      opts: [L("Göletler kuruyabilir, gölge ve su bulamayan hayvanlar zorlanabilir.", "Ponds can dry up, and animals that find no shade or water can struggle."), L("Canlılar yalnızca soğuktan etkilenir.", "Living things are affected only by cold."), L("Kuraklık bütün canlıların sayısını artırır.", "Drought increases the numbers of all living things."), L("Yalnızca insanlar etkilenir.", "Only people are affected.")], a: 0,
+      why: L("Sıcak hava dalgaları ve kuraklık su kaynaklarını azaltır. Kurbağa gibi suya bağlı canlılar üreme yerlerini, kirpi gibi küçük hayvanlar ise serin sığınaklarını kaybedebilir. Gölge, su ve sulak alanlar onlara yardım eder.", "Heat waves and drought reduce the water available. Animals that depend on water, such as frogs, can lose their breeding places, and small animals such as hedgehogs can lose their cool shelter. Shade, water and wetlands help them.") },
+    { o: "K12", q: L("Gece boş kalan binalarda gereksiz yanan dış ışıklar gece canlılarını nasıl etkiler?", "How do needless outdoor lights at empty buildings affect night animals?"),
+      opts: [L("Doğal karanlığı bozar: Böcekler lambalara toplanır, ışıktan kaçan yarasalar yollarını kaybeder.", "They break the natural darkness: Insects gather at the lamps, and bats that avoid light lose their routes."), L("Hiç etkilemez.", "They have no effect."), L("Bütün yarasaların daha kolay avlanmasını sağlar.", "They help all bats hunt more easily."), L("Yalnızca elektrik faturasını etkiler.", "They only affect the electricity bill.")], a: 0,
+      why: L("Buna ışık kirliliği denir. Gereksiz ışıkları kapatmak hem enerji tasarrufu sağlar hem de gece canlılarını korur.", "This is called light pollution. Switching off needless lights saves energy and protects night animals.") }
+  ];
+
+  /* ---------------- lost creatures: three per level ----------------
+     Each creature teaches a topic beyond the measurements: habitats, the roles of living things,
+     climate impacts on wildlife and everyday actions that protect it. */
+  var GEN = L("Genel bilgi", "General knowledge");
+  function Q(text, ok, w1, w2) { return { text: text, opts: [{ t: ok[0], ok: true, fb: ok[1] }, { t: w1[0], fb: w1[1] }, { t: w2[0], fb: w2[1] }] }; }
+  var LOST = [
+    {
+      hedgehog: { o: "K11", name: L("Kirpi", "Hedgehog"), title: L("Kirpi ve sıcak hava dalgası", "The hedgehog and the heat wave"),
+        say: L("Sıcaktan bunalmış bir kirpi, çitin dibinde gölge ve su arıyor.", "A hedgehog worn out by the heat is looking for shade and water at the foot of the hedge."),
+        text: L("Sıcak hava dalgalarında kirpi gibi küçük memeliler serin bir sığınak ve su bulamazsa zorlanır. Sık çalılar, yaprak yığınları ve sığ bir kap su onlara yardım eder. Kirpiye süt verilmez, çünkü sütü sindiremez. Su yeterlidir.",
+          "In heat waves, small mammals such as hedgehogs struggle when they find no cool shelter and no water. Dense shrubs, leaf piles and a shallow bowl of water help them. A hedgehog should never get milk, because it cannot digest it. Water is enough."),
+        q: Q(L("Sıcak bir yaz gününde kirpiye en çok ne yardım eder?", "What helps a hedgehog most on a hot summer day?"),
+          [L("Sık çalıların gölgesi ve sığ bir kap su", "The shade of dense shrubs and a shallow bowl of water"), L("Gölge ve su, sıcak hava dalgasında küçük canlıların hayatta kalmasını kolaylaştırır.", "Shade and water make it easier for small animals to get through a heat wave.")],
+          [L("Bir kap süt", "A bowl of milk"), L("Kirpiler sütü sindiremez ve hastalanabilir. Onlara su verilmelidir.", "Hedgehogs cannot digest milk and may fall ill. They should get water.")],
+          [L("Güneşli beton meydan", "The sunny concrete square"), L("Beton meydan gün boyu ısınır. Kirpinin ihtiyacı gölgedir.", "The concrete square heats up all day. The hedgehog needs shade.")]),
+        safe: L("Kirpi çitin gölgesine yerleşti.", "The hedgehog settled in the shade of the hedge.") },
+      bee: { o: "K10", name: L("Bal arısı", "Honeybee"), title: L("Arılar ve tozlaşma", "Bees and pollination"),
+        say: L("Çiçekleri kuruyan meydanda yolunu kaybetmiş bir bal arısı nektar arıyor.", "A honeybee has lost its way over the square, where the flowers have dried up, and is searching for nectar."),
+        text: L("Arılar ve diğer tozlayıcılar çiçekten çiçeğe polen taşır. Birçok meyve ve sebze bu tozlaşma sayesinde oluşur. Farklı zamanlarda çiçek açan bitkiler ve ilaçsız bahçeler arıları besler. Isparta'nın lavanta tarlaları da arıların sevdiği bir besin kaynağıdır.",
+          "Bees and other pollinators carry pollen from flower to flower. Many fruits and vegetables form only through this pollination. Plants that flower at different times and gardens without pesticides feed bees. The lavender fields of Isparta are a favorite food source of bees as well."),
+        q: Q(L("Arıların kampüste kalmasını en çok hangisi sağlar?", "What would keep bees on the campus best?"),
+          [L("Lavanta gibi farklı zamanlarda çiçek açan bitkiler dikmek", "Planting flowers such as lavender that bloom at different times"), L("Sırayla açan çiçekler arılara yaz boyunca besin sağlar.", "Flowers that bloom one after another feed bees all summer.")],
+          [L("Çiçekli alanları sık sık biçmek", "Mowing the flowering areas often"), L("Biçilen alanda çiçek kalmaz ve arılar besin bulamaz.", "A mown area has no flowers left, so bees find no food.")],
+          [L("Bahçeye geniş etkili böcek ilacı sıkmak", "Spraying the garden with a broad insecticide"), L("Geniş etkili böcek ilaçları arıları da öldürebilir.", "Broad insecticides can kill bees as well.")]),
+        safe: L("Arı yeşil çatıdaki lavantalara uçtu.", "The bee flew to the lavender on the green roof.") },
+      sparrow: { o: "K10", name: L("Serçe", "House sparrow"), title: L("Şehir kuşlarının barınağı", "Shelter for city birds"),
+        say: L("Fırtınada yuvası zarar gören bir serçe, durağın çatısında yeni bir yuva yeri arıyor.", "A sparrow whose nest was damaged in the storm is looking for a new nesting place on the roof of the shelter."),
+        text: L("Serçeler çatı aralıklarında ve sık çalılarda yuva yapar. Birçok şehirde yuva yerleri ve yavruların beslendiği böcekler azaldığı için serçeler de azalmıştır. Kuş evleri, sık çalılar ve yerli ağaçlar şehir kuşlarına barınak sağlar.",
+          "Sparrows nest in gaps under roofs and in dense shrubs. In many cities sparrows have declined, because nesting places and the insects that feed their chicks have become scarce. Nest boxes, dense shrubs and native trees give city birds shelter."),
+        q: Q(L("Kampüste kuşlara barınak sağlamanın en uygun yolu hangisidir?", "Which is the best way to give birds shelter on campus?"),
+          [L("Kuş evleri asmak, sık çalıları ve ağaçları korumak", "Putting up nest boxes and keeping dense shrubs and trees"), L("Kuş evleri ve sık bitki örtüsü kuşlara yuva ve saklanma yeri sağlar.", "Nest boxes and dense plants give birds places to nest and to hide.")],
+          [L("Bütün çalıları kesip alanı açmak", "Cutting all the shrubs to open up the area"), L("Çalılar kesilince kuşlar saklanacak ve yuva yapacak yer bulamaz.", "Without shrubs, birds have nowhere to hide or to nest.")],
+          [L("Kuşları ekmekle beslemek yeterlidir.", "Feeding the birds bread is enough."), L("Ekmek kuşlar için uygun bir besin değildir. Asıl ihtiyaç barınak ve doğal besindir.", "Bread is not suitable food for birds. What they really need is shelter and natural food.")]),
+        safe: L("Serçe ağaçtaki kuş evine yerleşti.", "The sparrow moved into the nest box on the tree.") }
+    },
+    {
+      lichen: { o: "K12", name: L("Liken", "Lichen"), title: L("Likenler ve temiz hava", "Lichens and clean air"),
+        say: L("Fırtına parktaki yaşlı bir ağaçtan dal koparmış. Dalın üstü gri-yeşil likenlerle kaplı.", "The storm broke a branch off an old tree in the park. The branch is covered in grey-green lichens."),
+        text: L("Likenler, bir mantar ile bir alg ya da siyanobakterinin birlikte yaşadığı canlılardır. Hava kirliliğine çok duyarlıdırlar. Temiz havalı yerlerde ağaç kabuklarında bol bulunur, kirli havada azalırlar. Bu yüzden hava kalitesinin canlı göstergesi olarak kullanılmaktadır.",
+          "Lichens are living partnerships of a fungus with an alga or a cyanobacterium. They are very sensitive to air pollution. They grow richly on tree bark where the air is clean and become rare where it is polluted. They are therefore used as living indicators of air quality."),
+        q: Q(L("Yoldan uzak parktaki ağaçlarda bol liken var, yol kenarındaki ağaçlarda ise neredeyse hiç yok. Bu neyi düşündürür?", "Trees in the park far from the road are covered in lichens, but trees by the road have almost none. What does this suggest?"),
+          [L("Parkın havası yol kenarından daha temizdir.", "The air in the park is cleaner than by the road."), L("Likenler kirli havada zor yaşar. Ölçümlerle birlikte güçlü bir ipucudur.", "Lichens struggle in polluted air. Together with measurements, they are a strong clue.")],
+          [L("Likenler ağaca zarar verir ve temizlenmelidir.", "Lichens harm the tree and should be removed."), L("Likenler ağaçtan besin almaz, yalnızca kabuğun üstünde yaşar.", "Lichens take no food from the tree. They only live on the bark.")],
+          [L("Hiçbir anlamı yoktur, likenler rastgele dağılır.", "It means nothing, because lichens grow at random."), L("Likenlerin dağılımı rastgele değildir. Havanın temizliği bu dağılımı güçlü biçimde etkiler.", "Lichens do not grow at random. Clean air strongly affects where they grow.")]),
+        safe: L("Liken bulundu ve saha günlüğüne eklendi.", "The lichen was found and added to the field journal.") },
+      swallow: { o: "K11", name: L("Kırlangıç", "Barn swallow"), title: L("Göçmen kuşlar ve ısınan iklim", "Migratory birds and a warming climate"),
+        say: L("Fırtınada sürüsünden ayrılan bir kırlangıç, fakülte girişinin sundurmasında dinleniyor.", "A swallow separated from its flock in the storm is resting on the canopy above the faculty door."),
+        text: L("Kırlangıçlar kışı Afrika'da geçirir ve baharda yuva yapmak için geri döner. Isınan iklim, bazı göçmen kuşların geliş zamanını ve besin aldıkları böceklerin ortaya çıkış zamanını değiştirmektedir. Bu iki zaman uyuşmazsa yavrular yeterince besin bulamayabilir.",
+          "Swallows spend the winter in Africa and return in spring to nest. A warming climate is changing when some migratory birds arrive and when the insects they feed on appear. If the two no longer match, the chicks may not find enough food."),
+        q: Q(L("İklim ısındıkça göçmen kuşlar hangi sorunla karşılaşabilir?", "Which problem can migratory birds face as the climate warms?"),
+          [L("Geliş zamanları ile besin aldıkları böceklerin ortaya çıkış zamanı uyuşmayabilir.", "Their arrival may no longer match the time when their insect food appears."), L("Bu uyuşmazlık yavruların beslenmesini zorlaştırabilir.", "Such a mismatch can make it hard to feed the chicks.")],
+          [L("Kuşlar ısınmadan hiç etkilenmez.", "Birds are not affected by warming at all."), L("Göç ve kuluçka zamanı sıcaklığa bağlıdır, bu yüzden ısınma kuşları etkiler.", "Migration and breeding follow temperature, so warming does affect birds.")],
+          [L("Kuşlar artık hiç göç etmez.", "Birds no longer migrate at all."), L("Göç sürmektedir. Değişen şey çoğunlukla zamanlamadır.", "Migration goes on. What changes is mostly the timing.")]),
+        safe: L("Kırlangıç binanın saçağındaki yuvasına uçtu.", "The swallow flew to its nest under the eaves.") },
+      squirrel: { o: "K10", name: L("Sincap", "Red squirrel"), title: L("Sincaplar ve unutulan tohumlar", "Squirrels and forgotten seeds"),
+        say: L("Bir sincap, toprağa gömdüğü cevizlerin yerini unutmuş ve telaşla arıyor.", "A squirrel has forgotten where it buried its walnuts and is searching in a hurry."),
+        text: L("Sincaplar kış için tohum ve cevizleri toprağa gömer, ama bir kısmının yerini unutur. Unutulan tohumların bir bölümü filizlenir ve yeni ağaçlar büyür. Hayvanların bitkilerin yayılmasına böyle yardım etmesine tohum dağılımı denir.",
+          "Squirrels bury seeds and nuts for the winter, but they forget where some of them are. Part of the forgotten seeds sprout and grow into new trees. When animals help plants spread in this way, it is called seed dispersal."),
+        q: Q(L("Sincabın unuttuğu cevizlerin bir kısmına ne olur?", "What happens to some of the walnuts the squirrel forgets?"),
+          [L("Filizlenir ve yeni ağaçlar büyür.", "They sprout and grow into new trees."), L("Unutulan tohumlar ormanların yayılmasına yardım eder.", "Forgotten seeds help forests spread.")],
+          [L("Hepsi çürür ve hiçbir işe yaramaz.", "They all rot and are of no use."), L("Bir kısmı çürüse de filizlenenler yeni ağaçlara dönüşür.", "Some rot, but those that sprout become new trees.")],
+          [L("Toprağı kirletir.", "They pollute the soil."), L("Ceviz doğal bir tohumdur ve toprağı kirletmez.", "A walnut is a natural seed and does not pollute the soil.")]),
+        safe: L("Sincap ağacına tırmandı.", "The squirrel climbed up its tree.") }
+    },
+    {
+      turtle: { o: "K12", name: L("Deniz kaplumbağası", "Loggerhead sea turtle"), title: L("Deniz kaplumbağaları ve plastik", "Sea turtles and plastic"),
+        say: L("Kumsala vuran plastik poşetlerin arasında bir deniz kaplumbağası yolunu şaşırmış.", "A sea turtle has lost its way among plastic bags washed up on the beach."),
+        text: L("Denizdeki plastik poşetler, kaplumbağaların besini olan denizanalarına benzeyebilir. Yutulan plastik sindirimi engelleyebilir. Türkiye'nin Akdeniz kumsalları, Caretta caretta türü deniz kaplumbağalarının önemli yumurtlama alanlarıdır. Poşet kullanımını azaltmak ve kumsalda çöp bırakmamak onları korur.",
+          "Plastic bags in the sea can look like jellyfish, which sea turtles eat. Swallowed plastic can block their digestion. The Mediterranean beaches of Türkiye are important nesting sites of the loggerhead turtle, Caretta caretta. Using fewer plastic bags and leaving no litter on beaches protects them."),
+        q: Q(L("Plastik poşet deniz kaplumbağası için neden tehlikelidir?", "Why is a plastic bag dangerous for a sea turtle?"),
+          [L("Denizanasına benzer ve kaplumbağa onu besin sanıp yutabilir.", "It looks like a jellyfish, so the turtle may swallow it as food."), L("Bu yüzden poşet ve plastik çöpün denize ulaşmaması çok önemlidir.", "That is why it matters so much that bags and plastic litter never reach the sea.")],
+          [L("Yalnızca suyun rengini değiştirir.", "It only changes the color of the water."), L("Asıl tehlike, poşetin yutulması ya da hayvanlara dolanmasıdır.", "The real danger is that bags are swallowed or get wrapped around animals.")],
+          [L("Tehlikeli değildir, denizde hemen çözünür.", "It is not dangerous, because it dissolves in the sea at once."), L("Plastik denizde çözünmez. Küçük parçalara ayrılır ve yıllarca kalır.", "Plastic does not dissolve in the sea. It breaks into small pieces that stay for years.")]),
+        safe: L("Poşetler toplandı, kaplumbağa denize döndü.", "The bags were collected, and the turtle swam back to the sea.") },
+      gull: { o: "K12", name: L("Martı", "Gull"), title: L("Açık çöp ve yaban hayatı", "Open rubbish and wildlife"),
+        say: L("Yemek artıklarına alışmış bir martı, açık bırakılmış bir çöp poşetini karıştırıyor.", "A gull that has got used to food scraps is rummaging in a rubbish bag left open."),
+        text: L("Açıkta bırakılan çöpler martı, kedi, köpek ve fare gibi canlıları insan yiyeceğine alıştırır. Bu besinler onlar için sağlıksızdır ve rüzgâr da çöpü etrafa saçar. Kapaklı çöp kutuları ve ayrıştırılmış atık hem canlıları hem de kampüsü korur.",
+          "Rubbish left in the open gets gulls, cats, dogs and rats used to human food. This food is unhealthy for them, and the wind scatters the litter. Bins with lids and separated waste protect both the animals and the campus."),
+        q: Q(L("Martıların çöpe alışmasını önlemenin en iyi yolu hangisidir?", "What is the best way to stop gulls getting used to rubbish?"),
+          [L("Çöpleri kapaklı kutularda toplamak ve yemek artığı bırakmamak", "Collecting rubbish in bins with lids and leaving no food scraps"), L("Artık bulamayan martılar doğal besinlerine döner.", "Gulls that find no scraps go back to their natural food.")],
+          [L("Martıları ekmek ve simitle beslemek", "Feeding the gulls bread and simit"), L("İnsan yiyeceği martılar için sağlıksızdır ve onları çöpe daha çok alıştırır.", "Human food is unhealthy for gulls and gets them even more used to rubbish.")],
+          [L("Çöp poşetlerini gece dışarıda açık bırakmak", "Leaving rubbish bags open outside at night"), L("Açık çöp hem hayvanları çeker hem de rüzgârla etrafa saçılır.", "Open rubbish attracts animals and is blown around by the wind.")]),
+        safe: L("Çöp poşeti kaldırıldı, martı denize doğru uçtu.", "The rubbish bag was cleared away, and the gull flew off over the sea.") },
+      earthworm: { o: "K10", name: L("Solucan", "Earthworm"), title: L("Solucanlar ve verimli toprak", "Earthworms and fertile soil"),
+        say: L("Yağmurdan sonra kaldırıma çıkan bir solucan, toprağa geri dönmeye çalışıyor.", "After the rain, an earthworm has crawled onto the paving and is trying to get back into the soil."),
+        text: L("Solucanlar bitki artıklarını yiyerek toprağı havalandırır ve besinle zenginleştirir. Kompost yığınlarında organik atıkların verimli toprağa dönüşmesine yardım ederler. Organik atık çöpe değil komposta gittiğinde solucanlara da yaşam alanı olur.",
+          "Earthworms eat plant remains, let air into the soil and enrich it with nutrients. In compost heaps they help organic waste turn into fertile soil. When organic waste goes to compost instead of the bin, it becomes a home for earthworms too."),
+        q: Q(L("Solucanlar kompost yığınında ne iş yapar?", "What do earthworms do in a compost heap?"),
+          [L("Organik atıkları parçalayıp verimli toprağa dönüşmesine yardım eder.", "They break down organic waste and help it turn into fertile soil."), L("Solucanlar doğanın geri dönüşüm ustalarıdır.", "Earthworms are the recyclers of nature.")],
+          [L("Kompostu bozar, bu yüzden uzaklaştırılmalıdır.", "They spoil the compost and should be removed."), L("Tersine, solucanlar kompostun olgunlaşmasını hızlandırır.", "On the contrary, earthworms speed up composting.")],
+          [L("Plastikleri ayrıştırır.", "They break down plastics."), L("Solucanlar plastiği ayrıştıramaz. Plastik sarı kutuya gider.", "Earthworms cannot break down plastic. Plastic goes to the yellow bin.")]),
+        safe: L("Solucan toprağa geri döndü.", "The earthworm went back into the soil.") }
+    },
+    {
+      frog: { o: "K11", name: L("Kurbağa", "Frog"), title: L("Kuraklık ve sulak alanlar", "Drought and wetlands"),
+        say: L("Kuraklıkta göleti kuruyan bir kurbağa, çatlamış çamurun üstünde su arıyor.", "A frog whose pond dried up in the drought is looking for water on the cracked mud."),
+        text: L("Kurbağaların yumurtaları ve iribaşları suda gelişir. Kuraklıkta göletler kuruyunca kurbağalar üreyecek yer bulamaz. Küçük göletler, yağmur bahçeleri ve sulak alanlar onlara sığınak olur. Kurak yıllarda göllerin ve sulak alanların suyu azaldığı için Isparta'daki Eğirdir Gölü gibi alanları korumak önemlidir.",
+          "Frog eggs and tadpoles develop in water. When ponds dry up in a drought, frogs have nowhere to breed. Small ponds, rain gardens and wetlands give them shelter. Lakes and wetlands hold less water in dry years, so places such as Lake Eğirdir in Isparta need protection."),
+        q: Q(L("Uzun bir kuraklık kurbağaları en çok nasıl etkiler?", "How does a long drought affect frogs most?"),
+          [L("Göletler kurur ve yumurtalarla iribaşlar için su kalmaz.", "Ponds dry up, and no water is left for eggs and tadpoles."), L("Bu yüzden gölet ve sulak alanları korumak önemlidir.", "That is why protecting ponds and wetlands matters.")],
+          [L("Hiç etkilemez, çünkü kurbağalar kuru yerde yaşar.", "Not at all, because frogs live on dry land."), L("Kurbağalar üremek için suya muhtaçtır.", "Frogs need water to breed.")],
+          [L("Kurbağalar çoğalır, çünkü daha çok sinek olur.", "Frogs multiply, because there are more flies."), L("Sinek artsa bile su olmadan kurbağalar üreyemez.", "Even with more flies, frogs cannot breed without water.")]),
+        safe: L("Kurbağa yeni gölete atladı.", "The frog hopped into the new pond.") },
+      dragonfly: { o: "K12", name: L("Yusufçuk", "Dragonfly"), title: L("Yusufçuklar ve temiz su", "Dragonflies and clean water"),
+        say: L("Bir yusufçuk, damlayan musluğun altındaki su birikintisini gölet sanmış.", "A dragonfly has mistaken the puddle under the dripping tap for a pond."),
+        text: L("Yusufçukların larvaları aylarca, bazen yıllarca suyun içinde yaşar. Temiz ve oksijenli suya ihtiyaç duydukları için yusufçuklar sağlıklı bir göletin iyi bir göstergesidir. Yetişkin yusufçuklar sivrisinek gibi böcekleri avlar.",
+          "Dragonfly larvae live in water for months, sometimes for years. Because they need clean water with enough oxygen, dragonflies are a good sign of a healthy pond. Adult dragonflies hunt insects such as mosquitoes."),
+        q: Q(L("Bir gölette çok sayıda yusufçuk yaşaması neyi düşündürür?", "What does it suggest when many dragonflies live at a pond?"),
+          [L("Göletin suyu büyük olasılıkla temiz ve sağlıklıdır.", "The water of the pond is probably clean and healthy."), L("Yusufçuk larvaları kirli suda zor yaşar.", "Dragonfly larvae struggle in polluted water.")],
+          [L("Gölet kirlenmiştir.", "The pond is polluted."), L("Tersine, yusufçuklar temiz suya ihtiyaç duyar.", "On the contrary, dragonflies need clean water.")],
+          [L("Gölette sivrisinekler çoğalacaktır.", "Mosquitoes will multiply in the pond."), L("Yusufçuklar ve larvaları sivrisinek avlar ve sayılarını azaltır.", "Dragonflies and their larvae hunt mosquitoes and keep their numbers down.")]),
+        safe: L("Yusufçuk yeni gölete uçtu.", "The dragonfly flew to the new pond.") },
+      bat: { o: "K12", name: L("Yarasa", "Bat"), title: L("Yarasalar ve ışık kirliliği", "Bats and light pollution"),
+        say: L("Gece boyunca yanık kalan ışıklar yüzünden yolunu şaşıran bir yarasa, balkonun altına sığınmış.", "A bat confused by lights that stayed on all night is hiding under the balcony."),
+        text: L("Gereksiz dış ışıklar gecenin doğal karanlığını bozar. Gece böcekleri lambaların çevresinde toplanıp tükenir, ışıktan kaçan yarasalar ise beslenme ve geçiş yollarını kaybeder. Buna ışık kirliliği denir. Gereksiz ışıkları kapatmak hem enerji tasarrufu sağlar hem de gece canlılarını korur.",
+          "Needless outdoor lights break the natural darkness of the night. Night insects gather around lamps and die there, while bats that avoid light lose their feeding and travel routes. This is called light pollution. Switching off needless lights saves energy and protects night animals."),
+        q: Q(L("Kampüsteki yarasaları korumak için hangisi yapılabilir?", "What can be done to protect the bats on campus?"),
+          [L("Gereksiz dış ışıkları kapatmak ve gerekenlerin yalnızca aşağıyı aydınlatmasını sağlamak", "Switching off needless outdoor lights and making the necessary ones light only downwards"), L("Karanlık geçiş yolları yarasaların beslenmesini kolaylaştırır.", "Dark routes make it easier for bats to feed.")],
+          [L("Bütün ağaçları güçlü projektörlerle aydınlatmak", "Lighting all trees with strong floodlights"), L("Güçlü ışıklar yarasaların geçiş yollarını bozar.", "Strong lights break up the routes that bats use.")],
+          [L("Yarasaları binalardan uzaklaştırmak için gürültü yapmak", "Making noise to drive the bats away from the buildings"), L("Yarasalar sivrisinek gibi böcekleri avlar. Kovulmak yerine korunmalıdırlar.", "Bats hunt insects such as mosquitoes. They should be protected, not driven away.")]),
+        safe: L("Yarasa ağaçtaki yarasa kutusuna uçtu.", "The bat flew to the bat box on the tree.") }
+    },
+    {
+      stork: { o: "K11", name: L("Leylek", "White stork"), title: L("Leylekler, göç ve sulak alanlar", "Storks, migration and wetlands"),
+        say: L("Göç yolunda fırtınaya yakalanan bir leylek, yapay zekâ platformunun köşesine konmuş.", "A stork caught in the storm on its migration has landed on the corner of the AI platform."),
+        text: L("Leylekler yazı Avrupa ve Anadolu'da geçirir, kışın Afrika'ya göç eder. Türkiye, göçmen kuşların kullandığı önemli göç yollarının üzerindedir. Sulak alanlar, leyleklerin yolculuk sırasında dinlenip beslendiği duraklardır. Kuraklık ve kuruyan sulak alanlar bu molaları zorlaştırmaktadır.",
+          "White storks spend the summer in Europe and Anatolia and migrate to Africa for the winter. Türkiye lies on important flyways of migratory birds. Wetlands are the stops where storks rest and feed on their journey. Drought and drying wetlands make these stops harder."),
+        q: Q(L("Göç eden leylekler için sulak alanlar neden önemlidir?", "Why are wetlands important for migrating storks?"),
+          [L("Yolculuk sırasında dinlenip beslendikleri duraklardır.", "They are the stops where storks rest and feed on their journey."), L("Sulak alanlar kuruyunca göçmen kuşların molaları zorlaşır.", "When wetlands dry up, the stops of migratory birds become harder.")],
+          [L("Leylekler suyu sevmez, sulak alanlar önemli değildir.", "Storks dislike water, so wetlands do not matter."), L("Leylekler sulak alanlarda kurbağa ve böcek avlar.", "Storks hunt frogs and insects in wetlands.")],
+          [L("Leylekler yalnızca sulak alanlarda yuva yapar.", "Storks nest only in wetlands."), L("Leylekler yuvalarını çoğunlukla çatı, baca ve direklere yapar. Sulak alanlar ise beslenme yeridir.", "Storks mostly nest on roofs, chimneys and poles. Wetlands are where they feed.")]),
+        safe: L("Leylek, salonun dışındaki direkte bulunan yuvasına uçtu.", "The stork flew to its nest on the pole outside the hall.") },
+      owl: { o: "K10", name: L("Baykuş", "Owl"), title: L("Baykuşlar ve doğal zararlı kontrolü", "Owls and natural pest control"),
+        say: L("Gün ışığında gözü kamaşan bir baykuş, rafın üstüne saklanmış.", "An owl dazzled by the daylight is hiding on top of the shelf."),
+        text: L("Baykuşlar gece avlanır ve bir yılda çok sayıda fare yakalar. Bu, doğal zararlı kontrolüdür. Fare zehiri, zehirlenen fareyi yiyen baykuşu da öldürebilir. Kapalı çöpler ve baykuş yuvaları zehirden daha iyi bir çözümdür.",
+          "Owls hunt at night and catch a great many mice in a year. This is natural pest control. Rat poison can also kill an owl that eats a poisoned mouse. Closed bins and owl nest boxes are a better answer than poison."),
+        q: Q(L("Kampüsteki farelerle baş ederken baykuşları korumak için hangisi en uygundur?", "Which is the best way to deal with mice on campus while protecting owls?"),
+          [L("Çöpleri kapalı tutmak ve baykuş yuvaları kurmak", "Keeping bins closed and putting up owl nest boxes"), L("Baykuşlar zehirsiz bir zararlı kontrolü sağlar.", "Owls give pest control without poison.")],
+          [L("Her yere fare zehiri koymak", "Putting rat poison everywhere"), L("Zehirlenen fareyi yiyen baykuş da zehirlenebilir.", "An owl that eats a poisoned mouse can be poisoned too.")],
+          [L("Yaşlı ağaçları kesmek", "Cutting down the old trees"), L("Yaşlı ağaçlar baykuşların barınağıdır.", "Old trees are where owls shelter.")]),
+        safe: L("Baykuş duvardaki baykuş yuvasına yerleşti.", "The owl settled in the owl box on the wall.") },
+      ladybug: { o: "K10", name: L("Uğur böceği", "Ladybird"), title: L("Uğur böcekleri ve gül bahçeleri", "Ladybirds and rose gardens"),
+        say: L("Fırtınada saksıdaki Isparta gülüne sığınan bir uğur böceği, yaprak bitlerini arıyor.", "A ladybird that sheltered on a potted Isparta rose during the storm is looking for aphids."),
+        text: L("Uğur böcekleri ve larvaları, bitkilere zarar veren yaprak bitlerini yer. Böylece bahçelerde doğal zararlı kontrolü yaparlar. Geniş etkili böcek ilaçları uğur böceklerini de öldürür. Isparta'nın simgesi olan yağ gülü bahçelerinde de bu küçük yardımcılar değerlidir.",
+          "Ladybirds and their larvae eat aphids, which damage plants. In this way they act as natural pest control in gardens. Broad insecticides kill ladybirds as well. In the oil-rose gardens that are the symbol of Isparta, these small helpers are valuable too."),
+        q: Q(L("Gül bahçesinde yaprak biti çoğaldığında doğaya en dost yaklaşım hangisidir?", "What is the most nature-friendly answer when aphids spread in a rose garden?"),
+          [L("Uğur böceklerini korumak, ilacı yalnızca gerektiğinde ve gereken yere kullanmak", "Protecting ladybirds and spraying only when and where it is needed"), L("Doğal düşmanları korunursa yaprak bitleri çoğu zaman kendiliğinden azalır.", "When their natural enemies are protected, aphids often decline by themselves.")],
+          [L("Bütün bahçeyi her hafta ilaçlamak", "Spraying the whole garden every week"), L("Geniş etkili ilaçlar uğur böceği ve arı gibi yararlı canlıları da öldürür.", "Broad sprays also kill useful animals such as ladybirds and bees.")],
+          [L("Gülleri sökmek", "Pulling out the roses"), L("Sorun gül değildir. Doğal dengeyi korumak yeterlidir.", "The roses are not the problem. Keeping the natural balance is enough.")]),
+        safe: L("Uğur böceği gülün yapraklarında işine döndü.", "The ladybird went back to work on the rose leaves.") }
+    }
   ];
 
   /* ---------------- level texts ---------------- */
@@ -265,7 +438,8 @@
       title: L("Isı Adası", "Heat Island"),
       sign: L("NOKTA · Kampüs A", "NOKTA · Campus A"),
       adaMove: L("Ada sıcak meydandaki planlama masasına geçiyor. Ölçümleri tamamladınız, şimdi onunla görüşünüz.", "Ada is walking to the planning table on the sunny square. Your readings are complete; talk to her there."),
-      table: L("Çalıştay masası: Mikroiklim ve yeşil kampüs", "Workshop table: Microclimate and green campus"),
+      table: L("Tema: Isı adası, gölge ve kentteki canlılar", "Theme: Heat island, shade and city wildlife"),
+      desk: L("Çalıştay masası: Mikroiklim ve yeşil kampüs", "Workshop table: Microclimate and green campus"),
       intro: L("Güneşli bir sabah. Kampüsün bazı yerleri diğerlerinden belirgin biçimde daha sıcak. NOKTA istasyonuyla dört noktada ölçüm yapacak, sıcaklık farklarını adil biçimde yorumlayacak ve en sıcak meydanı serinletecek bir plan kuracaksınız.",
         "A sunny morning. Some places on the campus are clearly warmer than others. You will measure at four points with the NOKTA station, read the temperature differences fairly and plan how to cool the hottest square."),
       obj: {
@@ -321,7 +495,7 @@
     {
       id: "air",
       title: L("Temiz Hava", "Clean Air"),
-      table: L("Çalıştay masası: Mikroiklim ve yeşil kampüs", "Workshop table: Microclimate and green campus"),
+      table: L("Tema: Hava kirliliği, likenler ve göçmen kuşlar", "Theme: Air pollution, lichens and migratory birds"),
       intro: L("Kampüsün en işlek yolu. Ölçüm istasyonunda artık bir PM2,5 ölçer var. Referans noktasında ölçüm yapacak, ölçerin yükseldiği yerlerde kirliliğin kaynaklarını bulacak ve her biri için gerçekçi bir önlem seçeceksiniz.",
         "The busiest road of the campus. The station now shows a PM2.5 meter. You will measure at the reference point, find the sources of pollution where the meter rises and choose a realistic measure for each of them."),
       obj: {
@@ -377,7 +551,8 @@
     {
       id: "waste",
       title: L("Döngüsel Kampüs", "Circular Campus"),
-      table: L("Çalıştay masası: Atık ve döngüsel ekonomi", "Workshop table: Waste and circular economy"),
+      table: L("Tema: Atık, döngüsel ekonomi ve deniz canlıları", "Theme: Waste, the circular economy and sea life"),
+      desk: L("Çalıştay masası: Atık ve döngüsel ekonomi", "Workshop table: Waste and circular economy"),
       intro: L("Rüzgâr çöpleri avlunun her yanına dağıtmış. Yedi atığı bulup doğru kutuya atacak, organik atıkları kompostlayacak ve kompostla büyüyen bahçeden çıkışa tırmanacaksınız.",
         "The wind has scattered rubbish all over the courtyard. You will find seven items, put each into the right bin, compost the organic waste and climb to the exit over the garden that the compost grows."),
       obj: {
@@ -423,7 +598,8 @@
     {
       id: "water",
       title: L("Su ve Enerji", "Water and Energy"),
-      table: L("Çalıştay masası: Su, kaynak verimliliği ve gençlik katılımı", "Workshop table: Water, resource efficiency and youth participation"),
+      table: L("Tema: Su, enerji, kuraklık ve gece canlıları", "Theme: Water, energy, drought and night animals"),
+      desk: L("Çalıştay masası: Su, kaynak verimliliği ve gençlik katılımı", "Workshop table: Water, resource efficiency and youth participation"),
       intro: L("Kampüste üç musluk damlıyor, yağmur suyu boşa akıyor ve boş sınıflarda ışıklar yanıyor. Muslukları onaracak, yağmur suyunu depoya yönlendirecek ve enerjiyi tasarruf ederek güneş enerjisiyle çalışan çıkış kapısını açacaksınız.",
         "Three taps drip on campus, rainwater runs to waste and lights burn in empty classrooms. You will fix the taps, lead the rainwater into a tank and save energy to open the solar-powered exit gate."),
       obj: {
@@ -487,7 +663,7 @@
     {
       id: "lab",
       title: L("NOKTA Laboratuvarı", "NOKTA Lab"),
-      table: L("Veriden aksiyona", "From data to action"),
+      table: L("Tema: Veriden aksiyona, iklim ve biyoçeşitlilik", "Theme: From data to action, climate and biodiversity"),
       intro: L("Topladığınız veriler laboratuvarda çalıştaya hazırlanıyor. Hatalı ölçümleri tanıyacak, bir YZ asistanının yazdığı raporu denetleyecek ve kürsüde kendi çözüm kartınızı sunacaksınız.",
         "Your data are prepared for the workshop in the lab. You will recognize faulty readings, check a report written by an AI assistant and present your own solution card at the podium."),
       obj: {
@@ -586,6 +762,11 @@
       labels: { ada: L("Ada", "Ada"), doctor: L("Veri doktoru", "Data doctor"), robot: L("YZ asistanı", "AI assistant"), card: L("Çözüm kartı", "Solution card"), podium: L("Kürsü", "Podium") }
     }
   ];
+
+  levels.forEach(function (lv, i) {
+    lv.lost = LOST[i];
+    Object.keys(LOST[i]).forEach(function (id) { var c = LOST[i][id]; cards["c_" + id] = { o: c.o, title: c.title, text: c.text, src: GEN }; });
+  });
 
   var names = { ada: L("Ada · NOKTA saha koordinatörü", "Ada · NOKTA field coordinator"), ece: L("Ece · Sıfır Atık gönüllüsü", "Ece · Zero Waste volunteer"), mert: L("Mert · Su ve enerji ekibi", "Mert · Water and energy team"), robot: L("YZ asistanı", "AI assistant"), station: L("NOKTA istasyonu", "NOKTA station"), you: L("Siz", "You") };
 
